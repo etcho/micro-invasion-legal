@@ -15,10 +15,11 @@ This Privacy Policy explains how the Android game "Micro Invasion", also publish
 
 ## Summary
 
-- **You do not need an account, and your progress never leaves your device.**
+- **You do not need an account, and your saved game stays on your device.**
 - The first world has no ads. From the second world on, the Game offers **rewarded videos from Google AdMob**, which you choose to watch or not. Where the law requires it (European Economic Area, United Kingdom, Switzerland and similar), we ask for your consent first.
-- The Game has **no in-app purchases and no analytics or crash reporting tools**.
-- Google Play, where you download the Game, handles data under its own policy and shows us statistics and crash reports that do not identify you (Section 5).
+- The Game uses **Google Analytics for Firebase** and **Firebase Crashlytics** to learn how difficult each stage is and to fix crashes. They receive device and usage information, **never your name or contact details**.
+- The Game has **no in-app purchases**.
+- Google Play, where you download the Game, handles data under its own policy and shows us statistics and crash reports that do not identify you (Section 6).
 - We never sell your data.
 
 ---
@@ -32,11 +33,11 @@ Email: **etcho.apps@gmail.com**
 
 ## 2. Data stored only on your device
 
-- **Your progress:** stars and medals for each stage, champion experience, upgrades, your chosen team and champion, achievements, Atlas entries, and which tips you have already seen. This includes which stages you opened with an ad and the date of your last Outbreak run.
+- **Your progress:** stars and medals for each stage, champion experience, upgrades, your chosen team and champion, achievements, Atlas entries, and which tips you have already seen. This includes which stages you opened with an ad and the date of your last Outbreak run, and how many times you tried each stage.
 - **Outbreak mode:** a run in progress and what you have earned in this mode, so you can continue later.
 - **Your settings:** music, sound effects, screen shake and language. Until you choose a language, the Game reads your device's language to pick one; this is not sent anywhere.
 
-This data is stored in the Game's private storage. We do not have access to it, and the Game does not send it anywhere. The consent tool and AdMob also keep their own data on the device, such as your consent choice. The Game is set not to take part in Android's cloud backup. When you move to a new phone, Android's own transfer tool may copy the data directly to the new device, depending on the manufacturer and Android version.
+This data is stored in the Game's private storage. We do not have access to these files. Some facts about each match, such as the attempt number and the stars, are included in the usage events described in Section 4. The consent tool, AdMob and Firebase also keep their own data on the device, such as your consent choice. The Game is set not to take part in Android's cloud backup. When you move to a new phone, Android's own transfer tool may copy the data directly to the new device, depending on the manufacturer and Android version.
 
 **To delete it:** uninstall the Game, or clear its storage in your Android settings. We keep no copy, so deleted progress cannot be recovered.
 
@@ -47,15 +48,24 @@ This data is stored in the Game's private storage. We do not have access to it, 
 - AdMob may process your device's advertising identifier, IP address (from which an approximate location can be estimated), device information, and information about the ads shown and clicked, as an independent controller under Google's policies.
 - In the European Economic Area, the United Kingdom and Switzerland, and where else required by law, we ask for your consent before ads are requested, using Google's consent tool. You can change your choice at any time on the Game's home screen > **Privacy options** (shown where this choice applies). If no ad can be shown, the stage or run opens anyway.
 - On Android you can also reset or delete your advertising ID in your device settings.
-- **Your progress is never shared with AdMob or used to select ads.**
+- **Your progress is not used to select ads.**
 - **Legal basis:** your consent where the law requires it; elsewhere, our legitimate interest in funding a free game (GDPR art. 6(1)(a) and (f); LGPD art. 7, I and IX).
 - More information: https://policies.google.com/technologies/partner-sites
 
-## 4. Permissions
+## 4. Analytics and crash reports
 
-The Game uses the internet, network state and advertising ID permissions, only to show ads. It does not access your precise location, contacts, photos, files, camera or microphone, and does not ask for your name, email or any other information about you.
+- We use **Google Analytics for Firebase** to measure how difficult each stage really is and how the Game is used, and **Firebase Crashlytics** to receive reports about crashes. They work from the first time you open the Game.
+- These services process an identifier of the Game's installation, device and operating system information, approximate location derived from the IP address (country and region), and usage events. Crash reports also include the stage, the mode and the wave being played.
+- Usage events describe the match, **never who you are**: for example, "the third attempt at the Scratch stage was lost on wave 7, with 9 towers, after 6 minutes", "a stage was won with 2 stars", "a match was left halfway", "an Outbreak run ended after 5 fights", "an ad was offered and declined".
+- Analytics **does not use the advertising ID** and is not used to personalize ads.
+- **Legal basis:** our legitimate interest in keeping the Game working and improving it (GDPR art. 6(1)(f); LGPD art. 7, IX), or your consent where the law requires it.
+- **Retention:** analytics data is kept for at most 14 months, and crash reports for up to 90 days.
 
-## 5. Google Play and links
+## 5. Permissions
+
+The Game uses the internet and network state permissions to show ads and send the data in Section 4, and the advertising ID permissions only for ads. The Google libraries also add technical permissions to finish sending data in the background and to learn which link led to the installation. It does not access your precise location, contacts, photos, files, camera or microphone, and does not ask for your name, email or any other information about you.
+
+## 6. Google Play and links
 
 You download and update the Game through **Google Play**, which processes data about your account, device and downloads as an independent controller, under the [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -69,15 +79,15 @@ We use this only to fix problems, improve the Game and answer reviews (legitimat
 
 **Link to this policy:** the Game's home screen has a link that opens this page in your browser, only when you tap it. The page is hosted on GitHub Pages, which, like any website, receives your IP address and browser information, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). The Game receives nothing back.
 
-## 6. If you write to us
+## 7. If you write to us
 
 If you email us, we receive your address and what you write, and use them only to answer you and handle your request. You can ask us to delete the conversation at any time.
 
-## 7. Sharing and international transfers
+## 8. Sharing and international transfers
 
-We do not sell personal data, and the Game sends no data to us. The only third party that receives data from the Game is Google (AdMob), as described in Section 3. Google may process data in other countries, with the safeguards of its own terms, such as the European Commission's Standard Contractual Clauses. We may disclose what you sent us by email only when required by law, and only to the extent strictly required.
+We do not sell personal data. The only third party that receives data from the Game is Google: AdMob, as an independent controller (Section 3), and Analytics for Firebase and Crashlytics, as our processor (Section 4). Google may process data in other countries, with the safeguards of its own terms, such as the European Commission's Standard Contractual Clauses. We may disclose what you sent us by email only when required by law, and only to the extent strictly required.
 
-## 8. Your rights
+## 9. Your rights
 
 Depending on where you live, you may have the right to access, correct or delete your data, to restrict or object to its processing, to data portability, and to be informed about with whom it is shared.
 
@@ -85,19 +95,19 @@ Depending on where you live, you may have the right to access, correct or delete
 - **Brazil (LGPD, art. 18):** you may also complain to the ANPD (Autoridade Nacional de Proteção de Dados).
 - **United States (California and other states with consumer privacy laws):** you will not be discriminated against for exercising your privacy rights.
 
-The data in Section 2 exists only on your device, so you control it directly. For anything else, email **etcho.apps@gmail.com**; we will answer within the period required by law. For ads, use the choices in Section 3; for data held by Google, your Google account.
+The data in Section 2 is on your device, so you control it directly. The Game has no account, so we cannot link the analytics or crash data to you by your name or email; uninstalling the Game or clearing its storage ends that installation's identifier. For anything else, email **etcho.apps@gmail.com**; we will answer within the period required by law. For ads, use the choices in Section 3; for data held by Google, your Google account.
 
-## 9. Age
+## 10. Age
 
 The Game is not directed to children under 13, and we do not knowingly collect personal data from children. If you believe a child's data was collected, contact us.
 
-## 10. Changes to this policy
+## 11. Changes to this policy
 
-If a future version of the Game starts to handle data differently, for example by adding purchases or analytics, we will update this policy no later than the release of that version. Changes are published at this address, with a new version number and effective date. If a change is material, we will also announce it in the Game's release notes.
+If a future version of the Game starts to handle data differently, for example by adding purchases or an account, we will update this policy no later than the release of that version. Changes are published at this address, with a new version number and effective date. If a change is material, we will also announce it in the Game's release notes.
 
 This policy may be translated into other languages. In case of conflict between a translation and the English version, the English version prevails, except where the law of your country requires otherwise.
 
-## 11. Contact
+## 12. Contact
 
 Email: **etcho.apps@gmail.com**
 
@@ -105,6 +115,6 @@ Email: **etcho.apps@gmail.com**
 
 | Version | Effective date | Changes |
 |---|---|---|
-| 2.0 | DATA_DE_VIGENCIA | Added rewarded ads from Google AdMob, consent and permissions (Sections 3 and 4) |
-| 1.1 | December 27, 2026 | Added the link to this policy on the Game's home screen (now Section 5) |
+| 2.0 | DATA_DE_VIGENCIA | Added rewarded ads from Google AdMob and consent (Section 3), analytics and crash reports with Firebase (Section 4), and permissions (Section 5) |
+| 1.1 | December 27, 2026 | Added the link to this policy on the Game's home screen (now Section 6) |
 | 1.0 | December 27, 2026 | First version |

@@ -8,7 +8,7 @@ permalink: /privacy-policy/
 
 # Micro Invasion - Privacy Policy
 
-**Effective date:** DATA_DE_VIGENCIA
+**Effective date:** December 27, 2026
 **Version:** 2.0
 
 This Privacy Policy explains how the Android game "Micro Invasion", also published as "Micro Invasion: Tower Defense" (package `com.etcho.micro_invasion`, the "Game"), handles data, and what rights you have.
@@ -43,7 +43,7 @@ This data is stored in the Game's private storage. We do not have access to thes
 
 ## 3. Advertising
 
-- The Game shows **rewarded videos** from **Google AdMob**: one to open each stage from the second world on, and one for each extra Outbreak run on the same day. The Game always asks before showing one. It has no banners and no ads during a match.
+- The Game shows **rewarded videos** from **Google AdMob**: one to open some of the stages from the second world on, and one for each extra Outbreak run on the same day. The Game always asks before showing one. It has no banners and no ads during a match.
 - Until you reach the second world, the Game does not contact AdMob.
 - AdMob may process your device's advertising identifier, IP address (from which an approximate location can be estimated), device information, and information about the ads shown and clicked, as an independent controller under Google's policies.
 - In the European Economic Area, the United Kingdom and Switzerland, and where else required by law, we ask for your consent before ads are requested, using Google's consent tool. You can change your choice at any time on the Game's home screen > **Privacy options** (shown where this choice applies). If no ad can be shown, the stage or run opens anyway.
@@ -115,6 +115,6 @@ Email: **etcho.apps@gmail.com**
 
 | Version | Effective date | Changes |
 |---|---|---|
-| 2.0 | DATA_DE_VIGENCIA | Added rewarded ads from Google AdMob and consent (Section 3), analytics and crash reports with Firebase (Section 4), and permissions (Section 5) |
+| 2.0 | December 27, 2026 | Added rewarded ads from Google AdMob and consent (Section 3), analytics and crash reports with Firebase (Section 4), and permissions (Section 5) |
 | 1.1 | December 27, 2026 | Added the link to this policy on the Game's home screen (now Section 6) |
 | 1.0 | December 27, 2026 | First version |

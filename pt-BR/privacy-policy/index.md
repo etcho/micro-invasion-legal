@@ -9,7 +9,7 @@ lang: pt-BR
 
 # Micro Invasion - Política de Privacidade
 
-**Data de vigência:** DATA_DE_VIGENCIA
+**Data de vigência:** 27 de dezembro de 2026
 **Versão:** 2.0
 
 Esta Política de Privacidade explica como o jogo Android "Micro Invasion", também publicado como "Micro Invasion: Tower Defense" (pacote `com.etcho.micro_invasion`, o "Jogo"), lida com dados, e quais são os seus direitos.
@@ -44,7 +44,7 @@ Esses dados ficam no armazenamento privado do Jogo. Não temos acesso a esses ar
 
 ## 3. Publicidade
 
-- O Jogo mostra **vídeos premiados** do **Google AdMob**: um para abrir cada fase do segundo mundo em diante e um para cada partida extra do Modo Surto no mesmo dia. O Jogo sempre pergunta antes de mostrar. Não há banners nem anúncios durante uma partida.
+- O Jogo mostra **vídeos premiados** do **Google AdMob**: um para abrir algumas das fases do segundo mundo em diante e um para cada partida extra do Modo Surto no mesmo dia. O Jogo sempre pergunta antes de mostrar. Não há banners nem anúncios durante uma partida.
 - Até você chegar ao segundo mundo, o Jogo não se comunica com o AdMob.
 - O AdMob pode tratar o identificador de publicidade do seu aparelho, o endereço IP (do qual se pode estimar uma localização aproximada), informações do aparelho e informações sobre os anúncios exibidos e clicados, como controlador independente, segundo as políticas do Google.
 - No Espaço Econômico Europeu, no Reino Unido e na Suíça, e onde mais a lei exigir, pedimos o seu consentimento antes de pedir anúncios, com a ferramenta de consentimento do Google. Você pode mudar a escolha a qualquer momento na tela inicial do Jogo > **Opções de privacidade** (exibido onde essa escolha se aplica). Se nenhum anúncio puder ser mostrado, a fase ou a partida abre do mesmo jeito.
@@ -116,6 +116,6 @@ E-mail: **etcho.apps@gmail.com**
 
 | Versão | Data de vigência | Mudanças |
 |---|---|---|
-| 2.0 | DATA_DE_VIGENCIA | Incluídos os anúncios premiados do Google AdMob e o consentimento (Seção 3), as estatísticas e os relatórios de falha com o Firebase (Seção 4) e as permissões (Seção 5) |
+| 2.0 | 27 de dezembro de 2026 | Incluídos os anúncios premiados do Google AdMob e o consentimento (Seção 3), as estatísticas e os relatórios de falha com o Firebase (Seção 4) e as permissões (Seção 5) |
 | 1.1 | 27 de dezembro de 2026 | Incluído o link para esta política na tela inicial do Jogo (agora Seção 6) |
 | 1.0 | 27 de dezembro de 2026 | Primeira versão |

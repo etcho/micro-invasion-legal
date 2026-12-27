@@ -7,7 +7,7 @@ Public legal documents of the game Micro Invasion (`com.etcho.micro_invasion`), 
 | https://etcho.github.io/micro-invasion-legal/privacy-policy/ | `privacy-policy/index.md` (English, prevails) |
 | https://etcho.github.io/micro-invasion-legal/pt-BR/privacy-policy/ | `pt-BR/privacy-policy/index.md` |
 
-The Play Console uses the English address.
+The game opens these addresses from `POLITICA` and `POLITICA_PT` in `scripts/interface/inicio.gd` (link on the home screen): Portuguese opens pt-BR, every other language opens English. The Play Console uses the English address.
 
 ## Changing the policy
 

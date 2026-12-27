@@ -9,7 +9,7 @@ permalink: /privacy-policy/
 # Micro Invasion - Privacy Policy
 
 **Effective date:** December 27, 2026
-**Version:** 1.0
+**Version:** 1.1
 
 This Privacy Policy explains how the Android game "Micro Invasion", also published as "Micro Invasion: Tower Defense" (package `com.etcho.micro_invasion`, the "Game"), handles data, and what rights you have.
 
@@ -44,7 +44,7 @@ This data is stored in the Game's private storage. We do not have access to it, 
 
 The Game does not access your location, contacts, photos, files, camera, microphone or advertising ID. It does not ask for your name, email or any other information about you.
 
-## 4. Google Play
+## 4. Google Play and links
 
 You download and update the Game through **Google Play**, which processes data about your account, device and downloads as an independent controller, under the [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -55,6 +55,8 @@ Google Play gives us, as the developer:
 - **Reviews** you choose to publish, with the name shown on your Google Play profile.
 
 We use this only to fix problems, improve the Game and answer reviews (legitimate interest: GDPR art. 6(1)(f); LGPD art. 7, IX). We do not try to identify you from the statistics and reports.
+
+**Link to this policy:** the Game's home screen has a link that opens this page in your browser, only when you tap it. The page is hosted on GitHub Pages, which, like any website, receives your IP address and browser information, under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). The Game receives nothing back.
 
 ## 5. If you write to us
 
@@ -92,4 +94,5 @@ Email: **etcho.apps@gmail.com**
 
 | Version | Effective date | Changes |
 |---|---|---|
+| 1.1 | December 27, 2026 | Added the link to this policy on the Game's home screen (Section 4) |
 | 1.0 | December 27, 2026 | First version |

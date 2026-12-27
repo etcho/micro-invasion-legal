@@ -1,0 +1,5 @@
+title: Micro Invasion
+description: Legal documents of the Micro Invasion game
+theme: jekyll-theme-primer
+exclude:
+  - README.md

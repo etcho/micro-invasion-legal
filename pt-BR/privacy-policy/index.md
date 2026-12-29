@@ -9,8 +9,8 @@ lang: pt-BR
 
 # Micro Invasion - Política de Privacidade
 
-**Data de vigência:** 28 de dezembro de 2026
-**Versão:** 2.1
+**Data de vigência:** 29 de dezembro de 2026
+**Versão:** 2.2
 
 Esta Política de Privacidade explica como o jogo Android "Micro Invasion", também publicado como "Micro Invasion: Tower Defense" (pacote `com.etcho.micro_invasion`, o "Jogo"), lida com dados, e quais são os seus direitos.
 
@@ -34,7 +34,7 @@ E-mail: **etcho.apps@gmail.com**
 
 ## 2. Dados guardados no seu aparelho
 
-- **O seu progresso:** estrelas e medalhas de cada fase, experiência do campeão, melhorias, o time e o campeão escolhidos, conquistas, fichas do Atlas e quais dicas você já viu. Isso inclui as fases que você abriu com um anúncio e a data da sua última partida do Modo Surto, e quantas vezes você tentou cada fase.
+- **O seu progresso:** estrelas e medalhas de cada fase, experiência do campeão, melhorias, o time e o campeão escolhidos, conquistas, fichas do Atlas, quais dicas você já viu e se o Jogo já pediu uma avaliação. Isso inclui as fases que você abriu com um anúncio e a data da sua última partida do Modo Surto, e quantas vezes você tentou cada fase.
 - **Modo Surto:** a partida em andamento e o que você ganhou nesse modo, para poder continuar depois.
 - **Google Play Games:** se você estiver conectado, um código embaralhado (hash) do seu ID de jogador, para o Jogo saber se o progresso do aparelho é daquela conta.
 - **Compra:** se você comprou o jogo sem anúncios, conforme a Google Play confirmou, para valer também sem internet.
@@ -79,6 +79,10 @@ A Google Play nos fornece, como desenvolvedor:
 - **Avaliações** que você escolher publicar, com o nome exibido no seu perfil da Google Play.
 
 Usamos isso só para corrigir problemas, melhorar o Jogo e responder às avaliações (legítimo interesse: GDPR art. 6(1)(f); LGPD art. 7º, IX). Não tentamos identificar você pelas estatísticas e pelos relatórios.
+
+### Avaliação (opcional)
+
+No fim do primeiro mundo e no da campanha, o Jogo pede à Google Play que mostre o cartão de avaliação dela dentro do Jogo. A Google Play decide se ele aparece, e você pode fechá-lo sem avaliar. As estrelas e o texto que você escrever vão direto para a Google Play, que os publica como avaliação. **O Jogo não os recebe nem fica sabendo se você avaliou**; ele só lembra que já pediu (Seção 2).
 
 ### Compra (opcional)
 
@@ -135,6 +139,7 @@ E-mail: **etcho.apps@gmail.com**
 
 | Versão | Data de vigência | Mudanças |
 |---|---|---|
+| 2.2 | 29 de dezembro de 2026 | Incluído o cartão de avaliação da Google Play, opcional (Seções 2 e 6) |
 | 2.1 | 28 de dezembro de 2026 | Incluído o Google Play Games, opcional: jogo salvo na sua conta Google, conquistas e ranking (Seções 2 e 6). Incluída a compra opcional do jogo sem anúncios (Seções 2 a 6) |
 | 2.0 | 27 de dezembro de 2026 | Incluídos os anúncios premiados do Google AdMob e o consentimento (Seção 3), as estatísticas e os relatórios de falha com o Firebase (Seção 4) e as permissões (Seção 5) |
 | 1.1 | 27 de dezembro de 2026 | Incluído o link para esta política na tela inicial do Jogo (agora Seção 6) |

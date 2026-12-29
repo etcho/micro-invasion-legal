@@ -8,8 +8,8 @@ permalink: /privacy-policy/
 
 # Micro Invasion - Privacy Policy
 
-**Effective date:** December 28, 2026
-**Version:** 2.1
+**Effective date:** December 29, 2026
+**Version:** 2.2
 
 This Privacy Policy explains how the Android game "Micro Invasion", also published as "Micro Invasion: Tower Defense" (package `com.etcho.micro_invasion`, the "Game"), handles data, and what rights you have.
 
@@ -33,7 +33,7 @@ Email: **etcho.apps@gmail.com**
 
 ## 2. Data stored on your device
 
-- **Your progress:** stars and medals for each stage, champion experience, upgrades, your chosen team and champion, achievements, Atlas entries, and which tips you have already seen. This includes which stages you opened with an ad and the date of your last Outbreak run, and how many times you tried each stage.
+- **Your progress:** stars and medals for each stage, champion experience, upgrades, your chosen team and champion, achievements, Atlas entries, which tips you have already seen, and whether the Game has already asked for a rating. This includes which stages you opened with an ad and the date of your last Outbreak run, and how many times you tried each stage.
 - **Outbreak mode:** a run in progress and what you have earned in this mode, so you can continue later.
 - **Google Play Games:** if you are signed in, a scrambled code (hash) of your player ID, so the Game can tell whether the progress on the device belongs to that account.
 - **Purchase:** whether you bought the ad-free game, as confirmed by Google Play, so that it also works offline.
@@ -78,6 +78,10 @@ Google Play gives us, as the developer:
 - **Reviews** you choose to publish, with the name shown on your Google Play profile.
 
 We use this only to fix problems, improve the Game and answer reviews (legitimate interest: GDPR art. 6(1)(f); LGPD art. 7, IX). We do not try to identify you from the statistics and reports.
+
+### Rating (optional)
+
+At the end of the first world and of the campaign, the Game asks Google Play to show its rating card inside the Game. Google Play decides whether to show it, and you can close it without rating. The stars and the text you write go straight to Google Play, which publishes them as a review. **The Game does not receive them and is not told whether you rated it**; it only remembers that it asked (Section 2).
 
 ### Purchase (optional)
 
@@ -134,6 +138,7 @@ Email: **etcho.apps@gmail.com**
 
 | Version | Effective date | Changes |
 |---|---|---|
+| 2.2 | December 29, 2026 | Added the Google Play rating card, optional (Sections 2 and 6) |
 | 2.1 | December 28, 2026 | Added Google Play Games, optional: saved game in your Google account, achievements and leaderboard (Sections 2 and 6). Added the optional ad-free purchase (Sections 2 to 6) |
 | 2.0 | December 27, 2026 | Added rewarded ads from Google AdMob and consent (Section 3), analytics and crash reports with Firebase (Section 4), and permissions (Section 5) |
 | 1.1 | December 27, 2026 | Added the link to this policy on the Game's home screen (now Section 6) |

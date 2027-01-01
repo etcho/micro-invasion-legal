@@ -9,8 +9,8 @@ lang: pt-BR
 
 # Micro Invasion - Política de Privacidade
 
-**Data de vigência:** 29 de dezembro de 2026
-**Versão:** 2.2
+**Data de vigência:** 1º de janeiro de 2027
+**Versão:** 2.3
 
 Esta Política de Privacidade explica como o jogo Android "Micro Invasion", também publicado como "Micro Invasion: Tower Defense" (pacote `com.etcho.micro_invasion`, o "Jogo"), lida com dados, e quais são os seus direitos.
 
@@ -38,7 +38,7 @@ E-mail: **etcho.apps@gmail.com**
 - **Modo Surto:** a partida em andamento e o que você ganhou nesse modo, para poder continuar depois.
 - **Google Play Games:** se você estiver conectado, um código embaralhado (hash) do seu ID de jogador, para o Jogo saber se o progresso do aparelho é daquela conta.
 - **Compra:** se você comprou o jogo sem anúncios, conforme a Google Play confirmou, para valer também sem internet.
-- **As suas configurações:** música, efeitos sonoros, tremor da tela e idioma. Enquanto você não escolhe um idioma, o Jogo lê o idioma do aparelho para decidir qual usar; isso não é enviado a lugar nenhum.
+- **As suas configurações:** música, efeitos sonoros, tremor da tela, zoom do mapa e idioma. Enquanto você não escolhe um idioma, o Jogo lê o idioma do aparelho para decidir qual usar; isso não é enviado a lugar nenhum.
 
 Esses dados ficam no armazenamento privado do Jogo. Não temos acesso a esses arquivos. O seu progresso e os dados do Modo Surto, mas não as configurações nem a compra, também são copiados para o Google Play Games se você estiver conectado (Seção 6). Alguns fatos de cada partida, como o número da tentativa e as estrelas, vão nos eventos de uso descritos na Seção 4. A ferramenta de consentimento, o AdMob e o Firebase também guardam dados próprios no aparelho, como a sua escolha de consentimento. O Jogo está configurado para não participar do backup do Android na nuvem. Quando você troca de celular, a ferramenta de transferência do próprio Android pode copiar os dados direto para o aparelho novo, dependendo do fabricante e da versão do Android.
 
@@ -139,6 +139,7 @@ E-mail: **etcho.apps@gmail.com**
 
 | Versão | Data de vigência | Mudanças |
 |---|---|---|
+| 2.3 | 1º de janeiro de 2027 | Incluído o zoom do mapa entre as configurações guardadas no aparelho (Seção 2) |
 | 2.2 | 29 de dezembro de 2026 | Incluído o cartão de avaliação da Google Play, opcional (Seções 2 e 6) |
 | 2.1 | 28 de dezembro de 2026 | Incluído o Google Play Games, opcional: jogo salvo na sua conta Google, conquistas e ranking (Seções 2 e 6). Incluída a compra opcional do jogo sem anúncios (Seções 2 a 6) |
 | 2.0 | 27 de dezembro de 2026 | Incluídos os anúncios premiados do Google AdMob e o consentimento (Seção 3), as estatísticas e os relatórios de falha com o Firebase (Seção 4) e as permissões (Seção 5) |

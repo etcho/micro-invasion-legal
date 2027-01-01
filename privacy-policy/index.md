@@ -8,8 +8,8 @@ permalink: /privacy-policy/
 
 # Micro Invasion - Privacy Policy
 
-**Effective date:** December 29, 2026
-**Version:** 2.2
+**Effective date:** January 1, 2027
+**Version:** 2.3
 
 This Privacy Policy explains how the Android game "Micro Invasion", also published as "Micro Invasion: Tower Defense" (package `com.etcho.micro_invasion`, the "Game"), handles data, and what rights you have.
 
@@ -37,7 +37,7 @@ Email: **etcho.apps@gmail.com**
 - **Outbreak mode:** a run in progress and what you have earned in this mode, so you can continue later.
 - **Google Play Games:** if you are signed in, a scrambled code (hash) of your player ID, so the Game can tell whether the progress on the device belongs to that account.
 - **Purchase:** whether you bought the ad-free game, as confirmed by Google Play, so that it also works offline.
-- **Your settings:** music, sound effects, screen shake and language. Until you choose a language, the Game reads your device's language to pick one; this is not sent anywhere.
+- **Your settings:** music, sound effects, screen shake, map zoom and language. Until you choose a language, the Game reads your device's language to pick one; this is not sent anywhere.
 
 This data is stored in the Game's private storage. We do not have access to these files. Your progress and Outbreak data, but not your settings or the purchase, are also copied to Google Play Games if you are signed in (Section 6). Some facts about each match, such as the attempt number and the stars, are included in the usage events described in Section 4. The consent tool, AdMob and Firebase also keep their own data on the device, such as your consent choice. The Game is set not to take part in Android's cloud backup. When you move to a new phone, Android's own transfer tool may copy the data directly to the new device, depending on the manufacturer and Android version.
 
@@ -138,6 +138,7 @@ Email: **etcho.apps@gmail.com**
 
 | Version | Effective date | Changes |
 |---|---|---|
+| 2.3 | January 1, 2027 | Added the map zoom to the settings stored on the device (Section 2) |
 | 2.2 | December 29, 2026 | Added the Google Play rating card, optional (Sections 2 and 6) |
 | 2.1 | December 28, 2026 | Added Google Play Games, optional: saved game in your Google account, achievements and leaderboard (Sections 2 and 6). Added the optional ad-free purchase (Sections 2 to 6) |
 | 2.0 | December 27, 2026 | Added rewarded ads from Google AdMob and consent (Section 3), analytics and crash reports with Firebase (Section 4), and permissions (Section 5) |
